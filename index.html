@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Job Offer - Apply Now</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1542744095-291d1f67b221?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(35,47,62,0.8);
+    }
+    header h1, header p, header img {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      animation: fadeInDown 1s ease-out;
+    }
+    header p {
+      font-size: 1.3rem;
+      animation: fadeInUp 1.2s ease-out;
+    }
+    .hero-img {
+      max-width: 220px;
+      margin-top: 25px;
+      animation: zoomIn 1.5s ease-in-out;
+    }
+    @keyframes fadeInDown {
+      from {opacity:0; transform:translateY(-40px);} to {opacity:1; transform:translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity:0; transform:translateY(40px);} to {opacity:1; transform:translateY(0);}
+    }
+    @keyframes zoomIn {
+      from {opacity:0; transform:scale(0.5);} to {opacity:1; transform:scale(1);}
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+    .card img {
+      width: 85px;
+      margin-bottom: 15px;
+    }
+    .apply-section {
+      text-align: center;
+      margin: 70px 0;
+    }
+    .apply-btn {
+      background: #ff9900;
+      color: #fff;
+      padding: 18px 50px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.4s ease;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(255,153,0,0.6);
+    }
+    .apply-btn:hover {
+      background: #e68a00;
+      box-shadow: 0 0 25px rgba(255,153,0,0.9);
+      transform: scale(1.05);
+    }
+    footer {
+      background: #232f3e;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Work with Amazon</h1>
+    <p>Exciting job opportunities with great pay and flexibility</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon Logo" class="hero-img">
+  </header>
+
+  <div class="container">
+    <h2 style="text-align:center; font-size:2rem;">Why Join Amazon?</h2>
+    <div class="benefits">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Salary">
+        <h3>Competitive Pay</h3>
+        <p>Get paid weekly with industry-leading compensation.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3100/3100646.png" alt="Schedule">
+        <h3>Flexible Hours</h3>
+        <p>Choose shifts that work best for you and your family.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135810.png" alt="Growth">
+        <h3>Career Growth</h3>
+        <p>Opportunities to grow within Amazon’s global network.</p>
+      </div>
+    </div>
+
+    <div class="apply-section">
+      <h2 style="margin-bottom:20px;">Ready to Start Your Amazon Career?</h2>
+      <a href="https://www.af9m8trk.com/DAJ11PB6/FQW12QAL/?s1=mim" target="_blank" class="apply-btn">Apply Now</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Amazon Jobs - This is a promotional landing page.</p>
+  </footer>
+</body>
+</html>
